@@ -1,0 +1,23 @@
+[project]
+name = "orders-service"
+version = "0.1.0"
+description = "Order management microservice"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.0",
+    "uvicorn[standard]>=0.41.0",
+    "sqlalchemy>=2.0.0",
+    "alembic>=1.18.0",
+    "psycopg[binary]>=3.2.0",
+    "pydantic>=2.14.0",
+    "pydantic-settings>=2.16.0",
+    "confluent-kafka>=2.16.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "orders_service"
+module-root = "src"
